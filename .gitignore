@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.uv/
+.python-version
+
+# Environmental credentials (local only)
+.env
+.env.*
+!.env.example
+
+# Operating System artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Generated Audit Reports / Output Artifacts
+output/
+out/
+temp_*.pdf
+
+# Confidential Customer Transaction Data / Documents
+synthetic/
